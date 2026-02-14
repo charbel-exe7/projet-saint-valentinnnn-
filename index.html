@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Saint valentin gift</title>
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <div class="box">
+      <h1>CUPIDON EST DE PASSAGE ❤️</h1>
+      <p>
+        Quand tu décideras de ne plus faire semblant de ne pas croire en
+        l’amour… est-ce que je devrai me sentir concerné ?
+      </p>
+
+      <form action="surprise.html" method="get">
+        <button type="submit" class="btn-oui">OUI' MON ROI 😍</button>
+      </form>
+
+      <button id="btn-fuyant">Non mouton</button>
+    </div>
+
+    <script>
+      const btn = document.getElementById("btn-fuyant");
+
+      // Fonction pour déplacer le bouton aléatoirement
+      btn.addEventListener("mouseover", () => {
+        const x = Math.random() * (window.innerWidth - btn.clientWidth);
+        const y = Math.random() * (window.innerHeight - btn.clientHeight);
+
+        btn.style.position = "fixed";
+        btn.style.left = x + "px";
+        btn.style.top = y + "px";
+      });
+    </script>
+  </body>
+</html>
